@@ -1,0 +1,63 @@
+% =============================================================================
+%  chapters/ch3-methodology.tex
+% =============================================================================
+\chapter{METHODOLOGY}
+\label{ch:methodology}
+
+This chapter discusses the research design and methodology employed in the
+study.
+
+\section{Research Design and Procedure}
+\label{sec:research-design}
+
+\figref{fig:research-design} shows the development model adopted.
+
+\begin{figure}[H]
+  \centering
+  \caption{Modified Waterfall Model}
+  \label{fig:research-design}
+  \includegraphics[width=0.6\linewidth]{chapter-3/research-design}
+  \apanote{Adapted from \citet{Amosa2023}.}
+\end{figure}
+
+\section{Research Setting}
+\label{sec:research-setting}
+
+Describe where the study was conducted.
+
+\section{System Requirements}
+\label{sec:system-requirements}
+
+% ---- Example: regular table -------------------------------------------------
+\begin{table}[H]
+  \caption{Hardware Specifications}
+  \label{tab:hardware}
+  \centering
+  \begin{tabularx}{\linewidth}{@{}lX@{}}
+    \toprule
+    \textbf{Component} & \textbf{Specification} \\
+    \midrule
+    Processor & \todo{CPU model} \\
+    Memory    & \todo{RAM} \\
+    GPU       & \todo{GPU model} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Evaluation Metrics}
+\label{sec:evaluation-metrics}
+
+% ---- Example: numbered equation that is also listed in the List of Equations
+Precision is computed using \eqnref{eq:precision}:
+\begin{equation}
+  \text{Precision} = \frac{TP}{TP + FP}
+  \label{eq:precision}
+  \eqlistentry{Precision}
+\end{equation}
+where $TP$ is the number of true positives and $FP$ is the number of
+false positives. Recall follows \eqnref{eq:recall}:
+\begin{equation}
+  \text{Recall} = \frac{TP}{TP + FN}
+  \label{eq:recall}
+  \eqlistentry{Recall}
+\end{equation}

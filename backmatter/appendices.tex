@@ -1,0 +1,23 @@
+% =============================================================================
+%  backmatter/appendices.tex
+%  Each \appendixsection starts a new page labelled APPENDIX A, B, C, ...
+%  Long appendices can live in their own files under backmatter/appendices/
+%  and be pulled in with \input{backmatter/appendices/appendix-b-letter-of-consent}.
+% =============================================================================
+\startappendices
+
+\appendixsection{Gantt Chart}
+\label{app:gantt-chart}
+\begin{center}
+  \includegraphics[width=\textwidth]{appendices/gantt-chart}
+\end{center}
+
+\appendixsection{Letter of Consent}
+\label{app:letter-of-consent}
+\input{backmatter/appendices/appendix-b-letter-of-consent}
+
+\appendixsection{Proofreading Certificate}
+\label{app:proofreading}
+% Scanned documents: export as PDF and include a page, e.g.
+% \includegraphics[width=\textwidth,page=1]{appendices/proofreading-certificate}
+\todo{insert scanned certificate}

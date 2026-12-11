@@ -1,0 +1,60 @@
+% =============================================================================
+%  chapters/ch4-results-and-discussion.tex
+%  Tip: organize sections around the specific objectives in Chapter 1.
+% =============================================================================
+\chapter{RESULTS AND DISCUSSION}
+\label{ch:results}
+
+\section{Objective One}
+\label{sec:results-objective-one}
+
+Present and interpret the results for the first objective.
+
+\begin{table}[H]
+  \caption{Detection Performance per Camera}
+  \label{tab:detection-results}
+  \centering
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    \textbf{Camera} & \textbf{Precision (\%)} & \textbf{Recall (\%)} & \textbf{F1-score (\%)} \\
+    \midrule
+    Camera 1 & 00.00 & 00.00 & 00.00 \\
+    Camera 2 & 00.00 & 00.00 & 00.00 \\
+    \midrule
+    \textbf{Average} & 00.00 & 00.00 & 00.00 \\
+    \bottomrule
+  \end{tabular}
+  \apanote{Values are computed using \eqnref{eq:precision} and \eqnref{eq:recall}.}
+\end{table}
+
+The F1-score combines both metrics:
+\begin{equation}
+  F_1 = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
+  \label{eq:f1}
+  \eqlistentry{F1-score}
+\end{equation}
+
+\section{Objective Two}
+\label{sec:results-objective-two}
+
+% ---- Example: side-by-side sub-figures --------------------------------------
+\begin{figure}[H]
+  \centering
+  \caption{Sample Outputs}
+  \label{fig:sample-outputs}
+  \begin{subfigure}[b]{0.45\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{chapter-4/sample-output-a}
+    \caption{View A}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.45\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{chapter-4/sample-output-b}
+    \caption{View B}
+  \end{subfigure}
+\end{figure}
+
+\section{Objective Three}
+\label{sec:results-objective-three}
+
+Present the evaluation results.

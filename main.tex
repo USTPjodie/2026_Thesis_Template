@@ -1,0 +1,63 @@
+% =============================================================================
+%  main.tex  –  Root file of the thesis manuscript. Compile THIS file.
+%
+%  Build:   latexmk            (uses .latexmkrc, output goes to build/)
+%  Manual:  pdflatex main -> bibtex main -> pdflatex main -> pdflatex main
+%
+%  Folder guide
+%    setup/        metadata (title, authors, panel) and your own macros
+%    frontmatter/  abstract, dedication, acknowledgment, abbreviations
+%    chapters/     one file per chapter
+%    backmatter/   appendices and curricula vitae
+%    figures/      images, one sub-folder per chapter
+%    references/   BibTeX database
+% =============================================================================
+\documentclass{ustp-thesis}
+% Options: \documentclass[times]{ustp-thesis}   -> Times-like font
+%          Paper size is A4 (set in ustp-thesis.cls)
+
+\input{setup/metadata}
+\input{setup/macros}
+
+\graphicspath{{figures/}}
+
+% Use \includeonly to compile selected chapters faster while drafting:
+% \includeonly{chapters/ch1-introduction}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+% FRONT MATTER  (roman page numbers, bottom centre)
+% -----------------------------------------------------------------------------
+\frontmatter
+\maketitlepage
+\makeapprovalsheet
+\input{frontmatter/abstract}
+\input{frontmatter/dedication}
+\input{frontmatter/acknowledgment}
+\tableofcontents
+\listoftables
+\listoffigures
+\listofequations
+% \input{frontmatter/abbreviations}   % optional
+
+% -----------------------------------------------------------------------------
+% MAIN MATTER  (arabic page numbers, top right, double-spaced)
+% -----------------------------------------------------------------------------
+\mainmatter
+\include{chapters/ch1-introduction}
+\include{chapters/ch2-review-of-related-literature}
+\include{chapters/ch3-methodology}
+\include{chapters/ch4-results-and-discussion}
+\include{chapters/ch5-conclusions-and-recommendations}
+
+% -----------------------------------------------------------------------------
+% BACK MATTER
+% -----------------------------------------------------------------------------
+\backmatter
+\makereferences{references/references}
+\include{backmatter/appendices}
+\include{backmatter/curriculum-vitae}
+\makeauthorshipcertificate
+
+\end{document}

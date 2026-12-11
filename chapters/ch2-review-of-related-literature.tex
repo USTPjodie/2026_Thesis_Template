@@ -1,0 +1,61 @@
+% =============================================================================
+%  chapters/ch2-review-of-related-literature.tex
+% =============================================================================
+\chapter{REVIEW OF RELATED LITERATURE}
+\label{ch:rrl}
+
+This chapter reviews literature relevant to \todo{topic}.
+
+\section{Theme One}
+\label{sec:rrl-theme-one}
+
+Discuss and synthesize related works \citep{Amosa2023, Chen2022}.
+
+\section{Theme Two}
+\label{sec:rrl-theme-two}
+
+\subsection{Sub-theme}
+\label{subsec:rrl-subtheme}
+
+Discuss the sub-theme \citep{Han2023}.
+
+\section{Synthesis Matrix}
+\label{sec:synthesis-matrix}
+
+\tabref{tab:synthesis-matrix} summarizes the reviewed studies. Long tables
+that cross pages use \texttt{longtable}; the caption and header repeat on
+every page.
+
+% ---- Example: multi-page table ----------------------------------------------
+\begingroup\singlespacing\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.20\linewidth}|>{\raggedright\arraybackslash}p{0.17\linewidth}|>{\raggedright\arraybackslash}p{0.20\linewidth}|>{\raggedright\arraybackslash}p{0.31\linewidth}|}
+  \caption[Synthesis Matrix of Related Studies]{Synthesis Matrix of Related Studies}
+  \label{tab:synthesis-matrix} \\
+  \hline
+  \textbf{Author/s} & \textbf{Method} & \textbf{Technology} & \textbf{Relevance to the Study} \\
+  \hline
+  \endfirsthead
+  \multicolumn{4}{l}{\textit{Table \thetable\ (continued)}} \\
+  \hline
+  \textbf{Author/s} & \textbf{Method} & \textbf{Technology} & \textbf{Relevance to the Study} \\
+  \hline
+  \endhead
+  \citet{Amosa2023} & Review & MC-MOT & \todo{...} \\ \hline
+  \citet{Chen2022}  & Experimental & YOLO, DeepSORT & \todo{...} \\ \hline
+  \citet{Han2023}   & Benchmark & MOTA, IDF1 & \todo{...} \\ \hline
+\end{longtable}
+\endgroup
+
+\section{Conceptual Framework}
+\label{sec:conceptual-framework}
+
+\figref{fig:conceptual-framework} illustrates the conceptual framework of the
+study.
+
+% ---- Example: figure (APA 7: caption above, note below) ---------------------
+\begin{figure}[H]
+  \centering
+  \caption{Conceptual Framework}
+  \label{fig:conceptual-framework}
+  \includegraphics[width=0.8\linewidth]{chapter-2/conceptual-framework}
+\end{figure}
